@@ -13,6 +13,7 @@ env/
 dist/
 build/
 .pytest_cache/
+.coverage
 
 # Alembic (keep structure, ignore auto-generated)
 backend/alembic/versions/__pycache__/
